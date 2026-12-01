@@ -4,15 +4,15 @@
   "version": "linux-95b89bced16e",
   "labview_version": "2026",
   "base_image": "nationalinstruments/labview:latest-linux",
-  "base_digest": "ghcr.io/elijah286/measurement-plugin-converter-labview-labview@sha256:f11176fd950a76d3cb8d7c147bdbfbce22843eb9a9c80f6b36c40d7332e0cdf9",
+  "base_digest": "ghcr.io/elijah286/measurement-plugin-converter-labview-labview@sha256:39965cda89cb63138eaddc2d0a44ebe5c0fb0d48ef7d220329ce14f67482f49a",
   "seed_image": "",
   "seed_digest": "",
   "worker_layer": "",
   "copied_from_base": false,
   "image_ref": "ghcr.io/elijah286/measurement-plugin-converter-labview-labview:linux-95b89bced16e",
-  "build_date": "2026-11-01T11:03:45Z",
+  "build_date": "2026-12-01T04:17:11Z",
   "git_sha": "9adeb5f8daa0fe0bba387f808df068f531d59d87",
-  "run_url": "https://github.com/elijah286/measurement-plugin-converter-labview/actions/runs/41299187847",
+  "run_url": "https://github.com/elijah286/measurement-plugin-converter-labview/actions/runs/46572746351",
   "vipc": [
     {
       "file": "Measurement Plug-In Converter.vipc",
